@@ -1,3 +1,6 @@
+/* NAMA : SERLI NADIA AZZAHRA
+NPM : 247006111080 */
+
 * {
   margin: 0;
   padding: 0;
@@ -18,7 +21,6 @@ body {
 
 .logo {
   height: 60px;
-  border-radius: 50%;
   transition: transform 0.3s ease;
 }
 
